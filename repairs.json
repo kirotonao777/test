@@ -1,0 +1,12 @@
+[
+  {
+    "repair_id": 1,
+    "room_id": 1,
+    "room_no": "101",
+    "building_name": "学生1号公寓",
+    "description": "漏水",
+    "status": "已完成",
+    "report_date": "2026-06-05",
+    "finish_date": "2026-06-05"
+  }
+]
